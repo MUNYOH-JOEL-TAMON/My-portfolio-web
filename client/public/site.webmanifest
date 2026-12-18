@@ -1,0 +1,16 @@
+{
+  "name": "Munyoh Joel Tamon — AI Engineer & Software Developer",
+  "short_name": "Munyoh Joel Tamon",
+  "description": "Official portfolio of Munyoh Joel Tamon, AI Engineer and Full-Stack Software Developer based in Buea, Cameroon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1f1a",
+  "theme_color": "#0a1f1a",
+  "icons": [
+    {
+      "src": "/images/portfolio-img.png",
+      "sizes": "429x581",
+      "type": "image/png"
+    }
+  ]
+}

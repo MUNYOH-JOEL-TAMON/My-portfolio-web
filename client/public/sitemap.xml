@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://my-portfolio-web.vercel.app/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://my-portfolio-web.vercel.app/images/portfolio-img.png</image:loc>
+      <image:title>Munyoh Joel Tamon — AI Engineer and Software Developer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://my-portfolio-web.vercel.app/images/tamonix.png</image:loc>
+      <image:title>Tamonix AI automation platform by Munyoh Joel Tamon</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://my-portfolio-web.vercel.app/images/nji-enterprise.png</image:loc>
+      <image:title>Nji Enterprise real estate platform by Munyoh Joel Tamon</image:title>
+    </image:image>
+  </url>
+</urlset>
